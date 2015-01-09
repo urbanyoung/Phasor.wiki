@@ -1,4 +1,4 @@
-# **Phasor for Halo:Combat Evloved & Custom Edition**
+# **Phasor for Halo PC & CE**
 
 ### Features:
 
