@@ -1,6 +1,6 @@
-### **Phasor is a server extension for Halo PC/CE which focuses on customization of gameplay.**
+# **Phasor is a server extension for Halo PC/CE which focuses on customization of gameplay.**
 
-Features:
+### Features:
 
 * Scripting system which allows deep customization of gameplay.
 * Inactive player detection and kicking.
